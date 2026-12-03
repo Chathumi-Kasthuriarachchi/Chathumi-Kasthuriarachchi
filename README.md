@@ -12,10 +12,10 @@ I'm a developer who enjoys turning ideas into useful, polished products. I care 
 
 ## A little about me
 
-🌱 Currently learning and growing through hands-on projects  
+🌱 Currently learning and growing through hands on projects  
 🔭 Exploring opportunities to build meaningful software  
 🤝 Open to collaborating on thoughtful, practical projects  
-💬 Happy to talk about development, ideas, and the things I'm learning  
+💬 Happy to talk about development, ideas and the things I'm learning  
 ⚡ I believe the best work happens when curiosity meets consistency
 
 ## 📫 Reach Me
