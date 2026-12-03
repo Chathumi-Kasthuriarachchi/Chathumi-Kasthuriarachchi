@@ -22,6 +22,7 @@ I'm a developer who enjoys turning ideas into useful, polished products. I care 
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-%2300D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://chathumi-kasthuriarachchi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chathumi-kasthuriarachchi)
 [![Medium](https://img.shields.io/badge/Medium-%23000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@chathubino)
 
@@ -45,6 +46,7 @@ I'm a developer who enjoys turning ideas into useful, polished products. I care 
 <div align="center">
 
 ![React](https://img.shields.io/badge/React-%2361DAFB?style=flat&logo=react&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=flat&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-%23339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-%23000000?style=flat&logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2306B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -76,6 +78,7 @@ I'm a developer who enjoys turning ideas into useful, polished products. I care 
 ![Git](https://img.shields.io/badge/Git-%23F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23181717?style=flat&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF?style=flat&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%232496ED?style=flat&logo=docker&logoColor=white)
 ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23FF9800?style=flat&logo=sublimetext&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-%2300979D?style=flat&logo=arduino&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=flat&logo=figma&logoColor=white)
